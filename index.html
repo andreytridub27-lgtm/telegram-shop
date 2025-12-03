@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Мини-магазин Oblakoff</title>
+<style>
+body { font-family: Arial; padding: 20px; }
+.item { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+button { margin-top: 5px; padding: 5px 10px; cursor: pointer; }
+select, input { margin-top: 5px; padding: 5px; width: 100%; max-width: 400px; }
+#cart { margin-top: 10px; border-top: 1px solid #ccc; padding-top: 10px; }
+h2, h3 { margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<h2>Каталог товаров</h2>
+
+<!-- Vozol Salt -->
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - Kiwi Passion Fruit Guava</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','Kiwi Passion Fruit Guava',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - Cherry Cola</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','Cherry Cola',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - Pomogranate Lemonade</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','Pomogranate Lemonade',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - Pineapple Passion Fruit</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','Pineapple Passion Fruit',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - LOVE 777</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','LOVE 777',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/vozol.jpg" width="200"><br>
+  <b>Vozol Salt - Blueberry Watermelon</b><br>25 CHF
+  <button onclick="addToCart('Vozol Salt','Blueberry Watermelon',25)">➕ В корзину</button>
+</div>
+
+<!-- Chaezer Black -->
+<div class="item">
+  <img src="images/brands/chaezer.jpg" width="200"><br>
+  <b>Chaezer Black - Flirt</b><br>25 CHF
+  <button onclick="addToCart('Chaezer Black','Flirt',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/chaezer.jpg" width="200"><br>
+  <b>Chaezer Black - Tripple Sour Apple</b><br>25 CHF
+  <button onclick="addToCart('Chaezer Black','Tripple Sour Apple',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/chaezer.jpg" width="200"><br>
+  <b>Chaezer Black - Tripple Berry</b><br>25 CHF
+  <button onclick="addToCart('Chaezer Black','Tripple Berry',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/chaezer.jpg" width="200"><br>
+  <b>Chaezer Black - Bali Tripple Shot</b><br>25 CHF
+  <button onclick="addToCart('Chaezer Black','Bali Tripple Shot',25)">➕ В корзину</button>
+</div>
+
+<!-- Elfliq -->
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Strawberry Snoow</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Strawberry Snoow',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Raspberry Lychee</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Raspberry Lychee',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Blackcurrant Aniseed</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Blackcurrant Aniseed',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Cherry Cola</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Cherry Cola',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - COLA</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','COLA',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Pink Grapefruit</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Pink Grapefruit',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Strawberry Cherry Lemon</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Strawberry Cherry Lemon',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Lemon Lime</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Lemon Lime',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - Pink Lemonade Soda</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','Pink Lemonade Soda',25)">➕ В корзину</button>
+</div>
+<div class="item">
+  <img src="images/brands/elfliq.jpg" width="200"><br>
+  <b>Elfliq - ElfBull Ice</b><br>25 CHF
+  <button onclick="addToCart('Elfliq','ElfBull Ice',25)">➕ В корзину</button>
+</div>
+
+<h3>Корзина</h3>
+<div id="cart"></div>
+
+<h3>Оформление заказа</h3>
+<label>Ваше имя:</label><br>
+<input type="text" id="name" placeholder="Введите имя"><br>
+
+<label>Телефон:</label><br>
+<input type="text" id="phone" placeholder="Введите номер"><br>
+
+<label>Точка самовывоза:</label><br>
+<select id="pickup">
+  <option value="Solothurn">Solothurn</option>
+  <option value="Grenchen">Grenchen</option>
+  <option value="Biel/Bienne">Biel/Bienne (после 19:00)</option>
+  <option value="Olten">Olten (после 19:00)</option>
+  <option value="Neuchâtel">Neuchâtel (после 19:00)</option>
+  <option value="Bern">Bern (после 19:00)</option>
+  <option value="Fribourg/Freiburg">Fribourg/Freiburg (после 19:00)</option>
+  <option value="Basel">Basel (после 19:00)</option>
+  <option value="Aarau">Aarau (после 19:00)</option>
+  <option value="Baden">Baden (после 19:00)</option>
+</select><br><br>
+
+<button onclick="sendOrder()">Оформить заказ</button>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>
+let cart = [];
+
+function addToCart(brand, taste, price) {
+  cart.push({brand, taste, price});
+  renderCart();
+}
+
+function renderCart() {
+  let html = cart.map(i => `${i.brand} - ${i.taste} - ${i.price} CHF`).join('<br>');
+  document.getElementById('cart').innerHTML = html;
+}
+
+function sendOrder() {
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const pickup = document.getElementById('pickup').value;
+
+  if (!name || !phone) {
+    alert("Пожалуйста, укажите имя и телефон");
+    return;
+  }
+  if (cart.length === 0) {
+    alert("Корзина пуста!");
+    return;
+  }
+
+  const order = {
+    name,
+    phone,
+    pickup,
+    items: cart
+  };
+
+  // Для теста локально
+  alert("Заказ оформлен:\n" + JSON.stringify(order, null, 2));
+
+  // Для Telegram Web App:
+  if (window.Telegram.WebApp) {
+    Telegram.WebApp.sendData(JSON.stringify(order));
+  }
+}
+</script>
+
+</body>
+</html>
